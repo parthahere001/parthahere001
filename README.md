@@ -10,10 +10,10 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=BF91F3&center=true&vCenter=true&width=780&height=60&lines=5%2C000%2B+installs.+Zero+spent+on+ads.;Word-by-word+lyrics%2C+dead-reckoned+to+the+beat.;Consumer-powered+healthcare+for+gig+workers.;Agents+that+ship+finished+work%2C+not+demos." alt="5,000+ installs. Zero spent on ads." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3200&pause=900&color=BF91F3&center=true&vCenter=true&width=780&height=60&lines=5%2C000%2B+installs.+Zero+spent+on+ads.;Word-by-word+lyrics%2C+dead-reckoned+to+the+beat.;Consumer-powered+healthcare+for+gig+workers.;Agents+that+ship+finished+work%2C+not+demos." alt="10,000+ installs. Zero spent on ads." />
 
 <p>
-  <a href="https://play.google.com/store/apps/details?id=com.exodus.lyricglow"><img src="https://img.shields.io/badge/Play%20Store-5%2C000%2B%20installs-BF91F3?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=1A1B27" alt="LyricGlow on Google Play — 5,000+ installs" /></a>
+  <a href="https://play.google.com/store/apps/details?id=com.exodus.lyricglow"><img src="https://img.shields.io/badge/Play%20Store-5%2C000%2B%20installs-BF91F3?style=for-the-badge&logo=googleplay&logoColor=white&labelColor=1A1B27" alt="LyricGlow on Google Play — 10,000+ installs" /></a>
   <img src="https://img.shields.io/badge/Paid%20ads-zero-38BDAE?style=for-the-badge&labelColor=1A1B27" alt="Zero paid ads" />
   <a href="https://github.com/search?q=is%3Apr+author%3Aparthahere001+is%3Amerged&type=pullrequests"><img src="https://img.shields.io/badge/Pull%20requests-17%20of%2020%20merged-BF91F3?style=for-the-badge&logo=github&logoColor=white&labelColor=1A1B27" alt="17 of 20 pull requests merged" /></a>
 </p>
