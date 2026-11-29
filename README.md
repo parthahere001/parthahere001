@@ -31,7 +31,7 @@ Android in Kotlin. PureScript on a checkout page millions of people pay through.
 **Word-by-word lyrics on your Android lock screen.** Any music player, any phone.
 
 > [!TIP]
-> **1,000+ installs in month one. 5,000+ today. Zero spent on ads.**
+> **1,000+ installs in month one. 10,000+ today. Zero spent on ads.**
 
 23,491 lines of Kotlin, 100% Compose, four months, one developer.
 
